@@ -16,8 +16,8 @@ require (
 	k8s.io/client-go v0.35.7
 	k8s.io/code-generator v0.35.7
 	k8s.io/utils v0.0.0-20251002143259-bc988d571ff4
-	knative.dev/hack v0.0.0-20260428014158-b2a37f1b6e7b
-	knative.dev/pkg v0.0.0-20260727151759-521cb33b33dd
+	knative.dev/hack v0.0.0-20261120143359-8705cd5af80b
+	knative.dev/pkg v0.0.0-20261128164906-ea7dd1052c14
 	sigs.k8s.io/yaml v1.6.0
 )
 
